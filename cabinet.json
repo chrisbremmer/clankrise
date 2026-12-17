@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-clankrise-b204b9ea",
+  "title": "Clankrise",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-clankrise-b204b9ea-a.gbc",
+      "sha256": "b204b9ea0255a19afc5d2130819b07fa33970f02b5766001bcd3e92ee92f8a36",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Arcade climber"
+  ],
+  "description": "Grab the next neon sign or leap a floor. Landing a leap on a star buys a second, but a missed leap burns three.",
+  "controls": [
+    "A grips left. B grips right.",
+    "Hold Up and tap a hand to reach two floors higher.",
+    "Start begins a run or retries."
+  ],
+  "instructions": "Beat the fire to floor 24 and hit the rooftop switch.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/clankrise",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
